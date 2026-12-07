@@ -15,11 +15,11 @@
   },
   "devDependencies": {
     "@digital2analogue2/parsimony": "^0.7.1",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@vitest/ui": "^5.1.2",
     "http-server": "^14.1.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.2",
+    "lint-staged": "^17.6.3",
     "vitest": "^5.1.2"
   }
 }
